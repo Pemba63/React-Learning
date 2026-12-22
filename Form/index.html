@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <div class="container">
+        <form action="">
+            <label for="fname">First  Name</label>
+            <input type="text" placeholder="Enter the First Name"><br>
+            <label for="lname">Last Name</label>
+            <input type="text" placeholder="Enter the Last Name"><br>
+            <label for="email">Email</label>
+            <input type="email" placeholder="Enter your email"><br>
+            <label for="password">Password</label>
+            <div class="password-field">
+                <input id="password" type="password" placeholder="Enter your password">
+                <button type="button" class="toggle-password" aria-label="Show password" onclick="togglePassword()">👁</button>
+            </div>
+            <button>Login</button>       
+            <button>Register</button>           
+        </form>
+    </div>
+    <script>
+        function togglePassword() {
+            const passwordInput = document.getElementById('password');
+            const toggleButton = document.querySelector('.toggle-password');
+            const isHidden = passwordInput.type === 'password';
+
+            passwordInput.type = isHidden ? 'text' : 'password';
+            toggleButton.textContent = isHidden ? '🙈' : '👁';
+            toggleButton.setAttribute('aria-label', isHidden ? 'Hide password' : 'Show password');
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+body{
+    background-color: #0b2adeee;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container{
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    background-color: #e9efeb;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+   
+}
+form{
+    display:grid;
+    justify-items: center;
+    
+}
+button{
+    background-color: #00ff33;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #0088cc;
+}
+input{
+    padding: 10px;
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    
+}
+.password-field{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.toggle-password{
+    background-color: transparent;
+    color: #333;
+    border: 1px solid #ccc;
+    padding: 8px 10px;
+    margin-top: 0;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.toggle-password:hover{
+    background-color: #f0f0f0;
+}
+input:focus{
+    border-color: #00ff33;
+    outline: none;
+}
+label{
+    margin-right: 10px;
+    font-weight: bold;
+}
